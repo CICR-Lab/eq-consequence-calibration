@@ -1,0 +1,13 @@
+Section,Metric,UnconstrainedMedian,UnconstrainedLow,UnconstrainedHigh,ConstrainedMedian,ConstrainedLow,ConstrainedHigh,Benchmark
+2025 Mw 7.7 earthquake consequences,Collapsed buildings,36215,27752,44369,17403,11763,24371,"15,114 [30]"
+2025 Mw 7.7 earthquake consequences,Disrupted road segments,33985,30272,37228,1817,1467,2426,>495 [43]
+2025 Mw 7.7 earthquake consequences,Fatalities,9214,7181,11319,4946,3432,6872,"3,757 [30]"
+2025 Mw 7.7 earthquake consequences,Injuries,473419,383508,565783,128444,97529,160112,">5,106 [43]"
+2025 Mw 7.7 earthquake consequences,Direct building losses ($ million),12196,10305,14091,6846,5413,8306,"7,606 [42]"
+2025 Mw 7.7 earthquake consequences,Injured people with t_h > 1 h,78875,58112,101695,9604,6705,16226,-
+Annual seismic risk,Collapsed buildings,458,446,484,173,167,184,-
+Annual seismic risk,Disrupted road segments,862,846,926,30,29,32,-
+Annual seismic risk,Fatalities,108,105,114,46,44,50,36 (1-133; Supplementary S4.1)
+Annual seismic risk,Injuries,3630,3549,3819,1475,1424,1565,-
+Annual seismic risk,Direct building losses ($ million),473,467,481,195,192,199,-
+Annual seismic risk,Injured people with t_h > 1 h,809,765,832,264,249,277,-

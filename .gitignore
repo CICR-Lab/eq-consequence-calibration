@@ -1,0 +1,9 @@
+.vscode/
+lsremote_out.txt
+push_out.txt
+model_demo/outputs/
+main_text_reproduction/figure_1/outputs/
+main_text_reproduction/figure_2/outputs/
+main_text_reproduction/figure_3/outputs/
+main_text_reproduction/figure_4/outputs/
+main_text_reproduction/table_1/outputs/
